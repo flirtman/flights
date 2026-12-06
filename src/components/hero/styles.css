@@ -1,0 +1,24 @@
+#hero {
+    min-height: calc(100vh - 100px);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding-top: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+    padding: 16px;
+    box-sizing: border-box;
+
+    h1 {
+        font-size: 5rem;
+        width: 40%;
+    }
+
+    @media (max-width: 800px) {
+        h1 {
+            width: 100%
+        }
+    }
+}

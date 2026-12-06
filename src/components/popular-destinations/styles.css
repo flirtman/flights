@@ -1,0 +1,38 @@
+#popular-destinations {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2.5rem;
+    padding: 24px;
+
+    .popular-destinations-content {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        flex: 0 0 260px; /* or max-width / percentage on desktop */
+        gap: 1rem;
+        width: 30%;
+    }
+
+    .destinations-grid {
+        display: flex;
+        flex: 1;
+        gap: 1.25rem;
+    }
+
+    .destination-card {
+        position: relative;
+        flex: 1;
+        aspect-ratio: 3 / 4; /* tall portrait card like the reference */
+        min-height: 260px;
+        border-radius: 16px;
+        overflow: hidden;
+        display: flex;
+        align-items: flex-end;
+        background-color: #ccc;
+        background-size: cover;
+        background-position: center;
+    }
+
+ 
+}

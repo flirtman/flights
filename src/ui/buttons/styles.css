@@ -1,0 +1,18 @@
+.btn {
+    padding: 12px 20px
+}
+.btn[data-veriant="black"] {
+    background: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    display: inline-flex;
+    width: fit-content;
+
+    svg {
+        color: white;
+        font-size: 14pt;
+    }
+}
+
+
